@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RS SMM</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<style>
+body{font-family:sans-serif;background:#0f172a;color:#fff;padding:16px}
+input,select,button{width:100%;box-sizing:border-box;padding:12px;margin:8px 0;border:0;border-radius:8px}
+button{background:#22c55e;color:#fff;font-size:16px}
+</style>
+</head>
+<body>
+<h2>RS SMM Panel</h2>
+<select>
+<option>Telegram সার্ভিস</option>
+<option>Facebook সার্ভিস</option>
+</select>
+<input type="url" placeholder="লিংক দিন">
+<input type="number" placeholder="পরিমাণ">
+<button onclick="order()">অর্ডার করুন</button>
+<script>
+const tg = window.Telegram.WebApp;
+tg.ready();
+tg.expand();
+function order(){
+  alert("এটি ডেমো, অর্ডার এখনো চালু হয়নি");
+}
+</script>
+</body>
+</html>
